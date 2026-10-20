@@ -15,7 +15,7 @@ function Footer() {
 
   return (
     <footer className="flex flex-row text-center justify-center bg-amber-600 w-3/4">
-      <div>
+      <div className="items-center justify-between">
         <p className="flex flex-row">&copy; {currentYear} Burak Yakan. All rights reserved.</p>
 
         <div className="flex flex-row items-center">

@@ -27,12 +27,12 @@ function Navbar() {
 
   return (
       <header>
-        <div className="flex flex-row bg-amber-700">
+        <div className="flex flex-row bg-gray-800 items-center h-12 m-8 p-3">
           <Link href="/">
             <Image src="/favicon.ico" alt="yakan.dev" width={24} height={24} />
           </Link>
 
-          <nav>
+          <nav className="font-bold text-white">
             <Link href="/about">About</Link>
             <Link href="/projects">Projects</Link>
             <Link href="/blog">Blog</Link>
