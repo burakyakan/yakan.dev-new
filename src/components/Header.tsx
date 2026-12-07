@@ -8,17 +8,17 @@ export default function Header() {
       <div className="mx-auto flex h-14 max-w-4xl items-center justify-between px-6">
         <Link
           href="/"
-          className="font-semibold tracking-tight text-foreground transition-colors hover:text-muted-foreground"
+          className="font-bold tracking-tight text-lg text-foreground transition-colors hover:text-muted-foreground"
         >
           Burak Yakan
         </Link>
 
-        <nav className="flex items-center gap-5 text-sm text-muted-foreground sm:gap-6">
-          <Link href="/#projects" className="transition-colors hover:text-foreground">
-            Projects
-          </Link>
+        <nav className="flex items-center gap-50 text-sm text-muted-foreground sm:gap-6">
           <Link href="/#about" className="transition-colors hover:text-foreground">
             About
+          </Link>
+          <Link href="/#projects" className="transition-colors hover:text-foreground">
+            Projects
           </Link>
           <Link href="/blog" className="transition-colors hover:text-foreground">
             Blog
@@ -26,9 +26,9 @@ export default function Header() {
           <Link href="/#contact" className="transition-colors hover:text-foreground">
             Contact
           </Link>
-          <Button variant="default" size="sm" render={<Link href="https://yakan.dev"/>}>
-          <Download className="mr-1.5 h-3.5 w-3.5" />
-            Download CV
+          <Button variant="default" size="sm" nativeButton={false} render={<a href="/Burak_Yakan_CV_EN.pdf" target="_blank" rel="noopener noreferrer"></a>}>
+            <Download className="mr-1.5 h-3.5 w-3.5" />
+              Download CV
           </Button>
         </nav>
       </div>
